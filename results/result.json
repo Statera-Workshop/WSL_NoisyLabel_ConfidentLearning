@@ -1,0 +1,17 @@
+{
+ "name": "wsl_confident_learning",
+ "group": "WSL_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above cross entropy on the noisy labels",
+ "metric": "clean test top-1 (36 classes)",
+ "value": 0.8044,
+ "chance": 0.7897,
+ "first10_loss": 1.4906,
+ "last10_loss": 0.28701,
+ "gpu_h": 0.056,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-22 07:37",
+ "notes": "Confident Learning (Northcutt et al. 2021): 4-fold out-of-sample probabilities (each fold 1/5 of the budget), per-class thresholds, prune by noise rate, retrain on the rest (logged loss = the final retraining); actual label noise 0.391; pruned 10148 of 26716 (true noisy among pruned 0.838); 4000 steps; seed 777"
+}
